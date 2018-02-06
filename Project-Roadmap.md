@@ -16,11 +16,11 @@ This document defines project evolution based of the [vision](https://docs.googl
 * Project graphics
 * Basic testing
 * Implement following stories:
-  - User wants to try WebAssembly "Hello, world" example
-  - User wants to compile basic C code
-  - User wants to compile basic Rust code
-  - User wants to publish their code on medium.com
-  - User wants to use graphics
+  - User trying WebAssembly "Hello, world" example
+  - User compiles basic C code
+  - User compiles basic Rust code
+  - User publishes their code on medium.com
+  - User uses graphics
   -
 * Fix UI issues
 
