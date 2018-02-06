@@ -9,7 +9,7 @@ This document defines project evolution based of the [vision](https://docs.googl
 * Define iterations / sprints
 * 
 
-## Minimul valuable product
+## Minimum valuable product
 
 * Project graphics (icons, logo, CSS, etc)
 * Basic testing
