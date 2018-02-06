@@ -1,5 +1,3 @@
-# Project Roadmap
-
 This document defines project evolution based of the [vision](https://docs.google.com/presentation/d/1JviCYrWtAQd8DiAimLZnexzyLMY0fST8L-vNTp2yMZk/edit?usp=sharing)
 
 ## Initial Prototype / Setting Up
