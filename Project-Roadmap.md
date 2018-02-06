@@ -11,9 +11,9 @@ This document defines project evolution based of the [vision](https://docs.googl
 * Define iterations / sprints
 * 
 
-## Minimal valuable product
+## Minimul valuable product
 
-* Project graphics
+* Project graphics (icons, logo, etc)
 * Basic testing
 * Implement following stories:
   - User trying WebAssembly "Hello, world" example
