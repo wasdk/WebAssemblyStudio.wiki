@@ -13,7 +13,7 @@ This document defines project evolution based of the [vision](https://docs.googl
 
 ## Minimul valuable product
 
-* Project graphics (icons, logo, etc)
+* Project graphics (icons, logo, CSS, etc)
 * Basic testing
 * Implement following stories:
   - User trying WebAssembly "Hello, world" example
