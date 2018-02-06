@@ -1,0 +1,21 @@
+# User stories
+
+## User trying WebAssembly "Hello, world" example
+
+TBD
+
+## User compiles basic C code
+
+TBD
+
+## User compiles basic Rust code
+
+TBD
+
+## User publishes their code on medium.com
+
+TBD
+
+## User uses graphics
+
+TBD
