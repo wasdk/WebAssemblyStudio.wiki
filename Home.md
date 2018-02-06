@@ -20,7 +20,7 @@ The project's vision is outlined in "Learn, Teach, Work and Play in the [Web Ass
 
 ## Teach
 
-- Teaching others it the best way to learn!
+- Teaching others is the best way to learn!
   * Users can create, modify, fork and share fiddles.
 - Reduce friction, no accounts, sign-ins or anything like that:
   * Unless users want to participate in an online community of fiddles.
