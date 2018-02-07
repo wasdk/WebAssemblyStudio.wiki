@@ -48,7 +48,7 @@ If the branch contains lot of small commits, you might be asked to squash the co
 
 ## 4. Run testing
 
-Make sure that your code follows our Style Guide and run from the WebAssemblyStudio folder:
+Make sure that your code follows our [[coding guidelines]] and run from the WebAssemblyStudio folder:
 
     npm run test
 
