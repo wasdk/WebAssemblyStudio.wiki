@@ -19,7 +19,7 @@ This document defines project evolution based of the [vision](https://docs.googl
   - User compiles basic Rust code
   - User publishes their code on medium.com
   - User uses graphics
-  -
+  - Feature Discovery
 * Fix UI issues
 
 ## Iteration 1
