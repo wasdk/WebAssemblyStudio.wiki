@@ -24,6 +24,10 @@ This document defines project evolution based of the [vision](https://docs.googl
 
 ## Iteration 1
 
+* Implement stories for specialized environments:
+  - User writes games
+  - User creates audio effects
+  - User creates physics simulation algorithms
 * TBD
 
 ## Iteration 2
