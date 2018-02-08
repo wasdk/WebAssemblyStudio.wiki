@@ -28,7 +28,7 @@ To fork the repository you need to have a GitHub account. Once you have an accou
 
 It is useful to have the upstream repository registered as well using:
 
-    git remote add upstream git://github.com/wasdk/WebAssemblyStudio.git
+    git remote add upstream https://github.com/wasdk/WebAssemblyStudio.git
 
 and periodically fetch it using `git fetch upstream`.
 
