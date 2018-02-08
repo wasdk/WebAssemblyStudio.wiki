@@ -42,7 +42,7 @@ and replace `{branch_name}` with a meaningful name that describes your feature o
 
 ## 3. Make changes
 
-Now that you have a new branch you can edit/create/delete files. Follow the standard Git workflow to stage and locally commit your changes -- there are lots of guides that explain Git.
+Now that you have a new branch you can edit/create/delete files. Follow the standard Git workflow to stage and locally commit your changes -- there are lots of guides that explain Git. Make sure the commit message explains the change (see https://chris.beams.io/posts/git-commit/ for examples).
 
 If the branch contains lot of small commits, you might be asked to squash the commits.
 
