@@ -26,5 +26,5 @@ Coding guidelines for the TypeScript code will be loosely derived from the [Type
 ### Style
 
 * Use 2 spaces per indentation
-* Use arrow functions over anonymous function expressions
+* Use arrow functions over anonymous function expressions and `obj.xxx.bind(obj, ...)`
 * Use double quotes for strings
