@@ -1,8 +1,8 @@
-Welcome to the WebAssemblyStudio!
+Welcome to the WebAssembly Studio!
 
 # Vision
 
-The project's vision is outlined in "Learn, Teach, Work and Play in the [Web Assembly Studio](https://docs.google.com/presentation/d/1JviCYrWtAQd8DiAimLZnexzyLMY0fST8L-vNTp2yMZk/edit?usp=sharing)".
+The project's vision is outlined in "Learn, Teach, Work and Play in the [WebAssembly Studio](https://docs.google.com/presentation/d/1JviCYrWtAQd8DiAimLZnexzyLMY0fST8L-vNTp2yMZk/edit?usp=sharing)".
 
 ## Learn
 
