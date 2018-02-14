@@ -48,7 +48,7 @@ If the branch contains lot of small commits, you might be asked to squash the co
 
 ## 4. Run testing
 
-Make sure that your code follows our [[coding guidelines]] and run from the WebAssemblyStudio folder:
+Make sure that your code follows our [[coding guidelines]] and run from the `WebAssemblyStudio/` folder:
 
     npm run test
 
@@ -64,7 +64,7 @@ Create a pull request on GitHub for your feature branch. The code will then be r
 
 ## 7. Code review and automated testing
 
-In addition to the GitHub pull request workflow, it is highly recommended that you communicate with the WebAssemblyStudio team, for example via the #general slack channel at wasm-studio.slack.com. That will help to find a reviewer for your patch and speed up the review process. 
+In addition to the GitHub pull request workflow, it is highly recommended that you communicate with the WebAssembly Studio team, for example via the #general slack channel at wasm-studio.slack.com. That will help to find a reviewer for your patch and speed up the review process. 
 
 You can speed up fetching a remote GitHub branch (possibly belonging to another user) using `git try {username} {branch_name}`. Add the following to the `.git/config` file to be able to do that:
 
