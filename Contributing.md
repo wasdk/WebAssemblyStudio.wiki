@@ -52,6 +52,8 @@ Make sure that your code follows our [[coding guidelines]] and run from the `Web
 
     npm run test
 
+It is recommended to add unit test(s) to the newly added or modified code.
+
 ## 5. Push changes to your fork/branch
 
 After lint and all tests pass, push the changes to your fork/branch on GitHub:
