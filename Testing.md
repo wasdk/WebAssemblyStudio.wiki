@@ -13,3 +13,8 @@ The unit tests are location at the "tests/" folder and further grouped by partic
 The jest allows to replace [modules with mocks](https://facebook.github.io/jest/docs/en/manual-mocks.html) -- that will allow to simply unit test creation.
 
 TBD 
+
+## References
+
+- https://facebook.github.io/jest/docs/en/tutorial-react.html
+- https://reactjs.org/blog/2014/09/24/testing-flux-applications.html
