@@ -44,7 +44,7 @@ and replace `{branch_name}` with a meaningful name that describes your feature o
 
 Now that you have a new branch you can edit/create/delete files. Follow the standard Git workflow to stage and locally commit your changes -- there are lots of guides that explain Git. Make sure the commit message explains the change (see [more examples](https://chris.beams.io/posts/git-commit/)).
 
-If the branch contains lot of small commits, you might be asked to squash the commits.
+We recommend to often combine touch-up commits with main one (squash) -- the `git commit --amend` can be used for that. The latter command will help updating the last commit message as well. (You may use git force push after that.) If the branch contains lot of small commits, you might be asked to squash the commits.
 
 ## 4. Run testing
 
@@ -59,6 +59,8 @@ It is recommended to add unit test(s) to the newly added or modified code. See [
 After lint and all tests pass, push the changes to your fork/branch on GitHub:
 
     git push origin {branch_name}
+
+For first time push, you may choose to use `--set-upstream` (or `-u`) option, so subsequent pushes can be done via just `git push`. For force push, which will destroy previous commits on the server, use `--force` (or `-f`) option.
 
 ## 6. Create pull request
 
