@@ -7,8 +7,8 @@ The project's vision is outlined in "Learn, Teach, Work and Play in the [WebAsse
 ## Learn
 
 - Users can control, inspect and understand every part of the WebAssembly compilation pipeline.
-  * Source language, Wast text format, Wasm binary format, x86/ARM disassembly in the browser.
-- Users can inspect and modify compilation artifacts: .wasm, .wast, etc.
+  * Source language, Wat text format, Wasm binary format, x86/ARM disassembly in the browser.
+- Users can inspect and modify compilation artifacts: .wasm, .wat, etc.
   * For generated artifacts to be modified, we need to work out a good UI to not overwrite changes.
 - Users are given useful feedback to guide them along the way.
 - Users can inspect runtime state:
@@ -38,7 +38,7 @@ The project's vision is outlined in "Learn, Teach, Work and Play in the [WebAsse
   * Demonstrate that the tools are of “production” quality, not just toys. Might be overkill for a fiddle application, but it’s important in gaining user trust.
 - Users can use individual features in the Fiddle to do one-off tasks:
   * E.g.,
-     + Type some .wast download .wasm
+     + Type some .wat download .wasm
      + Type some C/C++/Rust function, download .wasm with glue JavaScript code to embed in an application.
   * Allow users to upload files.
   * Don’t force users into a particular project structure.
