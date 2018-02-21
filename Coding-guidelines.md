@@ -21,10 +21,14 @@ Coding guidelines for the TypeScript code will be loosely derived from the [Type
 ### Comments
 
 * Unless it is a JSDoc comment, use single line comment `//`
-* Don't comment used code, remove it
+* Don't comment unused code, remove it
 
 ### Style
 
 * Use 2 spaces per indentation
 * Use arrow functions over anonymous function expressions and `obj.xxx.bind(obj, ...)`
 * Use double quotes for strings
+
+## JavaScript
+
+JavaScript is similar to the TypeScript style. It just does not require type annotations.
