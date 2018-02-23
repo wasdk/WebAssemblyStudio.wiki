@@ -75,6 +75,11 @@ You can speed up fetching a remote GitHub branch (possibly belonging to another 
     [alias]
       try = !sh -c 'IFS=\":\" read -ra ARGS <<< \"$0\" && git fetch https://github.com/${ARGS[0]}/WebAssemblyStudio.git ${ARGS[1]} && git checkout FETCH_HEAD'
 
+The things that are looked at during review:
+- How the change is related to the items listed in the [projects](https://github.com/wasdk/WebAssemblyStudio/projects).
+- How easy to maintain and support the solution in long run.
+- Quality of the patch: its [coding style](https://github.com/wasdk/WebAssemblyStudio/wiki/Coding-guidelines), be easy to read, be well documented, etc.
+
 ## 8. Merge into master
 
 If all goes well, a collaborator will merge your changes into the main repository.
