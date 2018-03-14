@@ -69,6 +69,6 @@ The currently architecture takes (or will take) in account following requirement
 
 |   | Requirement     | Current State  | Future Changes |
 |:-:|------|--|--|
-| 1 | Support low-bandwidth users | Large libraries not load is start time | |
+| 1 | Support low-bandwidth users | Large libraries do not load at start time | |
 | 2 | Responsive UI: main application thread shall not be block for more than 500 ms | N/A/ | |
 | 3 | Privacy | Share users data only for certain functionality, e.g. during publishing a fiddle | |
