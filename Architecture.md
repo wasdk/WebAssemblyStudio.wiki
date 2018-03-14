@@ -2,7 +2,7 @@
 
 This document contains the description of the WebAssembly Studio application architecture and main non-functional requirements that influence it. This is also a living document and will be evolved as the application progresses.
 
-## General Representation
+## Current State
 
 The application comprised of the client and server parts. The client part is a web application
 that is designed to run on any modern browser (with enabled WebAssembly v1 functionality).
