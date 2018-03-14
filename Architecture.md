@@ -49,7 +49,7 @@ Some operations require user code transformation or compilation. These operation
 - [Binaryen](https://github.com/WebAssembly/binaryen/) to validate and optimize .wasm files
 - [Clang format](https://github.com/tbfleming/cib) to format C/C++ files
 
-Some operation are available via micro-services:
+Some operation are available via [micro-services]:
 - [clang](https://github.com/yurydelendik/clang-heroku-slug) to build C/C++ files
 - [rustc](https://github.com/yurydelendik/rust-heroku-slug) to build Rust files
 
