@@ -1,4 +1,4 @@
-Welcome! Please get familiar with project [vision](https://github.com/wasdk/WebAssemblyStudio/wiki#vision).
+Welcome! Please get familiar with project [vision](https://github.com/wasdk/WebAssemblyStudio/wiki#vision) and its [[architecture]].
 
 We always looking for help with issues assigned to the projects mentioned at [Projects](https://github.com/wasdk/WebAssemblyStudio/projects), and you can always start off with [easy issues](https://github.com/wasdk/WebAssemblyStudio/labels/good%20first%20issue). Adding tests for non-verified code is highly appreciated too.
 
