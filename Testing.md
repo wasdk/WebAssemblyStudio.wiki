@@ -17,6 +17,14 @@ The jest allows to replace [modules with mocks](https://facebook.github.io/jest/
 
 Note: The project is at its first iterations and is migrated from the pilot code. It is essential to add (unit) test to existing code first.
 
+## Measuring test coverage
+
+It is recommended to measure test coverage when adding new unit tests. This helps you detect any uncovered lines/statements/functions. To generate a coverage report, simply run:   
+```bash
+npm run coverage
+```
+The generated coverage report includes coverage for all files in /src to give you the whole picture.
+
 ## References
 
 - https://reactjs.org/blog/2014/09/24/testing-flux-applications.html
