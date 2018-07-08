@@ -25,9 +25,26 @@ npm run coverage
 ```
 The generated coverage report includes coverage for all files in /src to give you the whole picture.
 
+## Mutation testing
+
+Measuring test coverage is great - it helps you find untested parts of your code. However, test coverage does not tell you much about the actual quality of your tests. Mutation testing is basically testing the quality of your tests to see if they are effective in catching bugs. The WebAssembly Studio development environment comes with the mutation testing framework **Stryker** installed. Running Stryker can be useful for when adding new unit tests to make sure that they are effective enough.
+
+#### Mutate a single file   
+> Useful for when writing tests for a single file/component
+```bash
+npm run mutate -- -m {path-to-file}
+npm run mutate -- -m src/components/StatusBar.tsx
+```
+
+#### Mutating the whole project (Takes about 7 hours)
+```bash
+npm run mutate
+```
+
 ## References
 
 - https://reactjs.org/blog/2014/09/24/testing-flux-applications.html
 - https://facebook.github.io/jest/docs/en/tutorial-react.html
 - https://github.com/airbnb/enzyme
 - [[Coding guidelines]]
+- http://stryker-mutator.io/
