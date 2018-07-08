@@ -47,4 +47,4 @@ npm run mutate
 - https://facebook.github.io/jest/docs/en/tutorial-react.html
 - https://github.com/airbnb/enzyme
 - [[Coding guidelines]]
-- http://stryker-mutator.io/
+- [Stryker](http://stryker-mutator.io/)
